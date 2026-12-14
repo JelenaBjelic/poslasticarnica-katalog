@@ -1,0 +1,146 @@
+[
+  {
+    "id": "coko-visnja",
+    "naziv": "Čoko višnja",
+    "opis": "Bez glutena · 12 porcija",
+    "kategorija": "torte",
+    "cenaRsd": 3490,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "malina-vanila",
+    "naziv": "Malina vanila",
+    "opis": "Veganska · 10 porcija",
+    "kategorija": "torte",
+    "cenaRsd": 3290,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "lesnik-san",
+    "naziv": "Lešnik san",
+    "opis": "Lešnik i mlečna čokolada",
+    "kategorija": "torte",
+    "cenaRsd": 3690,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "limun-oblak",
+    "naziv": "Limun oblak",
+    "opis": "Limun i lagani krem",
+    "kategorija": "torte",
+    "cenaRsd": 2990,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "slana-karamela",
+    "naziv": "Slana karamela",
+    "opis": "Karamel i bademi",
+    "kategorija": "torte",
+    "cenaRsd": 3590,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "pistac-torta",
+    "naziv": "Pistać torta",
+    "opis": "Pistać i bela čokolada",
+    "kategorija": "torte",
+    "cenaRsd": 3890,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "sumsko-voce",
+    "naziv": "Šumsko voće",
+    "opis": "Kupine, borovnice i maline",
+    "kategorija": "torte",
+    "cenaRsd": 3390,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "tiramisu-torta",
+    "naziv": "Tiramisu torta",
+    "opis": "Kafa, kakao i maskarpone",
+    "kategorija": "torte",
+    "cenaRsd": 3190,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "krempita",
+    "naziv": "Krempita",
+    "opis": "Vanila krem · kutija od 6",
+    "kategorija": "kolaci",
+    "cenaRsd": 1650,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "brauni",
+    "naziv": "Brauni",
+    "opis": "Crna čokolada · 1 komad",
+    "kategorija": "kolaci",
+    "cenaRsd": 340,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "pita-od-jabuka",
+    "naziv": "Pita od jabuka",
+    "opis": "Jabuka i cimet · 1 parče",
+    "kategorija": "kolaci",
+    "cenaRsd": 290,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "tart-sa-malinom",
+    "naziv": "Tart sa malinom",
+    "opis": "Prhko testo · 1 komad",
+    "kategorija": "kolaci",
+    "cenaRsd": 390,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "coko-keks",
+    "naziv": "Čoko keks",
+    "opis": "Komadići čokolade · 3 komada",
+    "kategorija": "kolacici",
+    "cenaRsd": 390,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "ovseni-keks",
+    "naziv": "Ovseni keks",
+    "opis": "Ovas i suvo grožđe · 3 komada",
+    "kategorija": "kolacici",
+    "cenaRsd": 350,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "kokos-kolacici",
+    "naziv": "Kokos kolačići",
+    "opis": "Kokos i vanila · 4 komada",
+    "kategorija": "kolacici",
+    "cenaRsd": 420,
+    "dostupan": true,
+    "slikaUrl": ""
+  },
+  {
+    "id": "cimet-zvezdice",
+    "naziv": "Cimet zvezdice",
+    "opis": "Cimet i bademi · 4 komada",
+    "kategorija": "kolacici",
+    "cenaRsd": 420,
+    "dostupan": true,
+    "slikaUrl": ""
+  }
+]
